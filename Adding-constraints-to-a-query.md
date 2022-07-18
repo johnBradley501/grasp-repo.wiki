@@ -69,7 +69,7 @@ only those with a year at or before 1320.
 To do this, we start by repeating the process we used to get the reference
 to data property :hasName earlier in this tutorial. Now, we point at
 :TransactionFactoid, and after clicking on the right button on the mouse choose
-"Add Variable". Now locate ":hasFromYear" in the long list of possible choices.Â 
+"Add Variable". Now locate ":hasFromYear" in the long list of possible choices.
 After moving the newly added variable name component you should see something
 like this.
 
@@ -82,8 +82,8 @@ choose "Add new Constraint" from the contextual menu.Â  You will now see:
 
 A pair of fields for a constraint have been added at the
 bottom of the :hasFromYear component, but the "??" show that they have not yet
-been set.Â  Double click on the left "??" and choose "<=" from the dropdown
-menu.Â  Then Double click on the right and enter 1320. The result will be:
+been set. Double click on the left "??" and choose "<=" from the dropdown
+menu. Then Double click on the right and enter 1320. The result will be:
 
 ![Figure image018.jpg](https://github.com/johnBradley501/grasp-repo/blob/master/misc/image018.jpg)
 
