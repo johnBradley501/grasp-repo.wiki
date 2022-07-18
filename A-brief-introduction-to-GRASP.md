@@ -72,3 +72,4 @@ top one puts the generated SPARQL query into the clipboard from whence it can
 be pasted into a document or web page. The middle run launches a web browser
 and runs the query, so that the browser thus created will display the results. The bottom run exports the material into a text file as standard SPARQL.
 
+The page [A first query](A-first-query) attached to this wiki shows you how to build a simple query in GRASP. 
