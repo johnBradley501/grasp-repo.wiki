@@ -47,7 +47,7 @@ it are three areas.
 clause' is where the materials for the "where" clause are created. The graph
 model is used as the basis for assembly.
 
-* The **middle area** (labelled 'SPARQL "Select" clause') Â is
+* The **middle area** (labelled 'SPARQL "Select" clause') is
 where materials for the "select" clause are assembled. SPARQL VarName items
 can be dragged from the Where Clause area here to include them in the Select
 clause. Sorting options and aggregates are also supported.
