@@ -4,7 +4,7 @@ First, a working copy of GRASP (unfortunately for Windows only -- I do not have 
 
 This wiki contains the following pages:
 
-* [A brief introduction to GRASP](A-brief-introduction-to-GRASP) gets you started.
+* [A brief introduction to GRASP](A-brief-introduction-to-GRASP) provides an introductory overview.
 
 * [A first query](A-first-query) walks you through the building of a first query in GRASP.
 
