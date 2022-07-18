@@ -23,10 +23,10 @@ exploit these servers. GRASP comes with metadata already preloaded for two
 sets of data:
 
 * DPRR (Digital Prosposography of the Roman Republic), whose RDF
-server is at <a href="https://romanrepublic.ac.uk/rdf">https://romanrepublic.ac.uk/rdf</a>,
+server is at <https://romanrepublic.ac.uk/rdf>,
 and
 
-* POMS (People of Medieval Scotland), whose RDF server is at <a href="https://www.poms.ac.uk/rdf">https://www.poms.ac.uk/rdf</a>.
+* POMS (People of Medieval Scotland), whose RDF server is at <https://www.poms.ac.uk/rdf>.
 
 ... but a user can add metadata for other servers that will
 allow him/her to exploit them instead.
