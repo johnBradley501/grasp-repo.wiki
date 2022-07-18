@@ -102,10 +102,10 @@ The query now looks like this in SPARQL:
     SELECT ?hasname ( COUNT( ?transactionfactoid ) AS ?transactionfactoid_count )
     WHERE { ?transactionfactoid a :TransactionFactoid ;
         :isTransactionType ?transactiontype ;
-        :hasTransactionOption &lt;https://www.poms.ac.uk/rdf/entity/TransactionOption/1&gt;;
+        :hasTransactionOption <https://www.poms.ac.uk/rdf/entity/TransactionOption/1>;
         :hasFromYear ?hasfromyear .
     ?transactiontype a :TransactionType ;
         :hasName ?hasname .
-    FILTER ( ?hasfromyear &lt;= 1320 ) }
+    FILTER ( ?hasfromyear <= 1320 ) }
     GROUP BY ?hasname
     ORDER BY DESC( ?transactionfactoid_count )
