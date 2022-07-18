@@ -1,6 +1,6 @@
 Welcome to the grasp-repo wiki!
 
-First, a working copy of GRASP (for Windows only -- I do not have a Macintosh, and could not make the mechanisms provided to generate a Mac version on my Windows machine work) can be loaded from [here](https://github.com/johnBradley501/grasp-repo/blob/master/misc/grasp.zip). Unzip the contents, and place the directory wherever you like.  Inside it you will find `grasp.exe` which is the executable that starts GRASP.
+First, a working copy of GRASP (for Windows only -- I do not have a Macintosh, and could not make the mechanisms provided to generate a Mac version on my Windows machine work) can be loaded from [here](https://github.com/johnBradley501/grasp-repo/raw/master/misc/grasp.zip). Unzip the contents, and place the directory wherever you like.  Inside it you will find `grasp.exe` which is the executable that starts GRASP.
 
 This wiki contains the following pages:
 
