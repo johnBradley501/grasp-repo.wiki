@@ -1,6 +1,6 @@
 Welcome to the grasp-repo wiki!
 
-First, a working copy of GRASP (unfortunately for Windows only -- I do not have a Macintosh, and could not make the mechanisms work that are supposed to generate a Mac version on my Windows machine) can be loaded from [here](https://github.com/johnBradley501/grasp-repo/raw/master/misc/grasp.zip). Unzip the contents, and place the directory wherever you like.  Inside it you will find `grasp.exe` which is the executable that starts GRASP. GRASP requires at least Java 1.8 to be set up on your machine.
+First, a working copy of GRASP (unfortunately for Windows only -- I do not have a Macintosh, and could not make the mechanisms work that are supposed to generate a Mac version on my Windows machine) can be loaded from [here](https://github.com/johnBradley501/grasp-repo/raw/master/misc/grasp.zip). Unzip the contents, and place the directory wherever you like.  Inside it you will find `grasp.exe` which is the executable that starts GRASP. GRASP requires at least Java 11 to be set up on your machine.
 
 This wiki contains the following pages:
 
