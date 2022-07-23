@@ -4,7 +4,7 @@ Grasp (*GRA*phical *SP*arql query builder) allows select-type
 SPARQL queries to be built in a network graph environment that can then be
 exported as standard SPARQL. GRASP is written in RCP-oriented Eclipse Java,
 and can either operate standalone, or as a set of plugins in the Eclipse
-framework. It requires at least Java 1.8 to be available to run.
+framework. It requires at least Java 11 to be available to run.
 
 It meant to operate where there is:
 
